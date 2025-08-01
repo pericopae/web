@@ -2,7 +2,7 @@
 
 ## *Anachronistic A/V*
 ### *Noise Studies &*
-### *Artifacts
+### *Artifacts*
 
 * [Bandcamp](https://pericopae.bandcamp.com)
 * [Instagram](https://instagram.com/pe.rico.pae)
