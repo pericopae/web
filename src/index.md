@@ -5,11 +5,13 @@ Functioning simultaneously as *alias* and *trajectory*, Pericopae frames the ong
 ---
 Notes on *Pericopae*
 
-† A semi-public *alias*, *pseudonym*, or *handle* functioning primarily as conceptual vessel for artifacts online and elsewhere.
+† A semi-public *alias*, *pseudonym*, or *handle* functioning primarily as conceptual vessel.
 
-‡ A derivation of the singular *pericope*, from the Greek περί "*peri*" - *around* and κοπή "*cope*" - cut; an extract or a selection from a book, a set of verses that forms one coherent thought, a narrative fragment, or a section of text that stands alone.
+‡ Plural form of the singular *pericope*, from the Greek περί "*peri*" - *around* and κοπή "*cope*" - cut; an extract or a selection from a book, a set of verses that forms one coherent thought, a narrative fragment, or a section of text that stands alone.
 
-Δ Represented in the International Phonetic Alphabet (IPA) as /ˈpɛri ˌkoʊpeɪ/. The stressed syllable /pɛr/ uses the mid-front vowel \[ɛ] as in *red*, followed by the unstressed \[i] as in *happy*. The second part /ˌkoʊpeɪ/ corresponds to “copae,” with the secondary stress /koʊ/ using the diphthong \[oʊ] as in *go*, followed by /peɪ/ which uses the diphthong \[eɪ] as in *say*. This notation captures intentional variation of sound structure and reflects the “ae” ending pronounced with the /eɪ/ vowel quality, as in *aerobic* or *day*, rather than the established pronunciation of the diphthong ae, which is typically rendered as /iː/ as in aegis (/ˈiːdʒɪs/) or /æ/ as in aesthetic (/æsˈθɛtɪk/), depending on historical or regional usage.
+Δ Language is a binding element between other forms of media, such as photographs, videos, and sound recordings, and transforms adjacent elements through juxtaposition and semantic resonation. Similarities abound in Découpé, William Burroughs' Cut-Up Technique, Erasure Poetry, Concrete Poetry, et al.; exopoetics. Applied conceptually in a way similar to Dick Higgins' concept of *Intermedia*, where *Concrete Poetry* *Objects*, *Performance*, and *Conceptual Art*, among others, are encapsulated in a ring of similarity with other heterogenous yet interrelated expressions, with language as the "steersman" - *kubernetes*. Cybernetics.
+
+◊ Represented in the International Phonetic Alphabet (IPA) as /ˈpɛri ˌkoʊpeɪ/. The stressed syllable /pɛr/ uses the mid-front vowel \[ɛ] as in *red*, followed by the unstressed \[i] as in *happy*. The second part /ˌkoʊpeɪ/ corresponds to “copae,” with the secondary stress /koʊ/ using the diphthong \[oʊ] as in *go*, followed by /peɪ/ which uses the diphthong \[eɪ] as in *say*. This notation captures intentional variation of sound structure and reflects the “ae” ending pronounced with the /eɪ/ vowel quality, as in *aerobic* or *day*, rather than the established pronunciation of the diphthong ae, which is typically rendered as /iː/ as in aegis (/ˈiːdʒɪs/) or /æ/ as in aesthetic (/æsˈθɛtɪk/), depending on historical or regional usage.
 
 ---
 Notes on *Diagenesis*
