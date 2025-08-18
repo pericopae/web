@@ -1,4 +1,4 @@
-**Pericopae**: Anachronistic A/V *Noise Studies & Artifacts* † ‡ Δ ◊
+PERICOPAE: Anachronistic A/V *Noise Studies & Artifacts* † ‡ Δ ◊
 ---
 
 † A semi-public *alias*, *pseudonym*, or *handle* functioning primarily as conceptual vessel.
@@ -7,6 +7,5 @@
 
 Δ Functioning simultaneously as *alias* and *trajectory*, Pericopae frames the ongoing and perpetual activity of cultural production as inherent personal process analogous to geological *diagenesis* - continuously ingesting and transforming the sedimentary remnants of daily life as *Acta Diurna*: Artifact or Reliquary.
 
-◊ 
-
+◊ Represented in the International Phonetic Alphabet (IPA) as /ˈpɛri ˌkoʊpeɪ/. The stressed syllable /pɛr/ uses the mid-front vowel [ɛ] as in _red_, followed by the unstressed [i] as in _happy_. The second part /ˌkoʊpeɪ/ corresponds to “copae,” with the secondary stress /koʊ/ using the diphthong [oʊ] as in _go_, followed by /peɪ/ which uses the diphthong [eɪ] as in _say_. This notation captures intentional variation of sound structure and reflects the “ae” ending pronounced with the /eɪ/ vowel quality, as in _aerobic_ or _day_, rather than the established pronunciation of the diphthong ae, which is typically rendered as /iː/ as in aegis (/ˈiːdʒɪs/) or /æ/ as in aesthetic (/æsˈθɛtɪk/), depending on historical or regional usage.
 ---
