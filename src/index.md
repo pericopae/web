@@ -1,5 +1,12 @@
 PERICOPAE: Anachronistic A/V *Noise Studies & Artifacts* † ‡ Δ ◊
 ---
+Links:
+* https://www.pericopae.com
+* https://pericopae.bandcamp.com
+* https://www.exposuretx.com
+* https://etx.fm
+
+---
 
 † A semi-public *alias*, *pseudonym*, or *handle* functioning primarily as conceptual vessel.
 
