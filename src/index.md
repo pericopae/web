@@ -1,6 +1,5 @@
 # PERICOPAE † ‡ Δ ◊
 ## *Anachronistic A/V: Noise Studies & Artifacts*
-### About
 
 † A semi-public *alias*, *pseudonym*, or *handle* functioning primarily as conceptual vessel.
 
@@ -16,4 +15,6 @@
 * [pericopae.bandcamp.com](https://pericopae.bandcamp.com) 
 * [pericopae.substack.com](https://pericopae.substack.com)
 * [exposuretx.com](https://www.exposuretx.com)
-* [etx.fm](https://etx.fm))
+* [etx.fm](https://etx.fm)
+
+---
